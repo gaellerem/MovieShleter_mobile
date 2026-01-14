@@ -2,7 +2,7 @@
     "dependencies": {
       "he": "*",
       "axios": "*",
-      "validator": "13.12.0",
+      "validator": "13.15.22",
       "use-debounce": "*",
       "@expo/vector-icons": "^14.0.2",
       "react-native-screens": "3.31.1",
